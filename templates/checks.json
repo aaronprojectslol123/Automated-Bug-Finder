@@ -1,0 +1,20 @@
+{
+  "templates": [
+    {
+      "id": "passive-example-001",
+      "name": "Example debug marker",
+      "type": "Information Disclosure",
+      "severity": "Info",
+      "contains": "debug mode",
+      "description": "A generic debug-mode phrase was found in the response. Confirm whether sensitive debug information is exposed."
+    },
+    {
+      "id": "passive-example-002",
+      "name": "Example stack trace marker",
+      "type": "Information Disclosure",
+      "severity": "Info",
+      "contains": "stack trace",
+      "description": "A stack-trace phrase was found. Review whether internal paths or implementation details are exposed."
+    }
+  ]
+}
